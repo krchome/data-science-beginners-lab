@@ -1,0 +1,2 @@
+All four case checks and SQLite join checks passed.
+Top 50 hits: 29

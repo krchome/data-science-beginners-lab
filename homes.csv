@@ -1,0 +1,13 @@
+area,price_k,split
+50,210,train
+70,220,train
+90,300,train
+110,310,train
+130,350,train
+150,420,train
+170,420,train
+190,490,train
+120,355,test
+80,255,test
+160,440,test
+180,445,test
